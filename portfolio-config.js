@@ -16,7 +16,7 @@ window.PORTFOLIO_CONFIG = {
     heroCharacterAlt: "Karakter Firuls",
     heroTitleArt: "assets/asset/portofolio.png",
     heroTitleAlt: "PORTfolio",
-    bioHtml: `Halo, saya <strong>Muhamad Firdaus El Ghaby</strong> — seorang <strong>2D, 3D &amp; Pixel Artist</strong> sekaligus mahasiswa <strong>Teknologi Game di PENS</strong>. Saya fokus menciptakan aset <strong>Charakter game, Animasi , Environment, dan UI</strong>, serta memiliki pemahaman di bidang <strong>Charakter Desain dan Consep Art</strong>. Saat ini terbuka untuk peluang magang sebagai 2D/Pixel Artist di studio game profesional untuk terus berkembang bersama tim.`,
+    bioHtml: `Halo, saya <strong>Muhamad Firdaus El Ghaby</strong> — seorang <strong>2D, 3D &amp; Pixel Artist</strong> sekaligus mahasiswa <strong>Teknologi Game di PENS</strong>. Saya fokus menciptakan aset <strong>Charakter game, Animasi , Environment, dan UI</strong>, serta memiliki pemahaman di bidang <strong>Charakter Desain dan Concept Art</strong>. Saat ini terbuka untuk peluang magang sebagai 2D/Pixel Artist di studio game profesional untuk terus berkembang bersama tim.`,
     resumeUrl: "https://drive.google.com/file/d/18z9NYYMRAkMzjRaq811l1wlSDZ9sGfEc/view?usp=sharing"
   },
 
