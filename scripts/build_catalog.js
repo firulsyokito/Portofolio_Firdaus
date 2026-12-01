@@ -54,22 +54,18 @@ const gameMeta = {
   'game 7': { id: 'p07', num: '07', title: 'Crabfish Torpedo' }
 };
 
-const catalog = {};
-for (const [gFolder, meta] of Object.entries(gameMeta)) {
-  catalog[meta.id] = {
-    id: meta.id,
-    num: meta.num,
-    title: meta.title,
-    assets: []
-  };
-  
-  const gDir = path.join('asset game saya kerjakan', gFolder);
-  if (!fs.existsSync(gDir)) continue;
+const otherArtFolders = {
+  other_pixel: { id: 'other_pixel', num: '08', title: 'Asset Pixel Lainnya', folder: 'asset pixel lainnya' },
+  other_raster: { id: 'other_raster', num: '09', title: 'Asset Raster Lainnya', folder: 'asset raster lainnya' },
+  other_3d: { id: 'other_3d', num: '10', title: 'Asset 3D Lainnya', folder: 'asset 3d lainnya' }
+};
+
+function collectMediaAssets(rootDir, webRoot, resolveCategory) {
+  const results = [];
+  if (!fs.existsSync(rootDir)) return results;
 
   function walk(currentDir, relativeSub) {
     const entries = fs.readdirSync(currentDir, { withFileTypes: true });
-    
-    // Group files to prefer .gif over .png when an animated gif exists for that sheet
     const fileNames = entries.map(e => e.name);
     const gifNames = new Set(fileNames.filter(n => n.toLowerCase().endsWith('.gif')).map(n => n.toLowerCase()));
 
@@ -79,19 +75,18 @@ for (const [gFolder, meta] of Object.entries(gameMeta)) {
         walk(fullPath, relativeSub ? relativeSub + '/' + ent.name : ent.name);
       } else {
         const ext = path.extname(ent.name).toLowerCase();
-        if (ent.name.endsWith('.bak') || ent.name.endsWith('.tmp')) continue;
+        if (ent.name.endsWith('.bak') || ent.name.endsWith('.tmp') || ent.name === '.gitkeep') continue;
 
-        // If this is a png that was converted to a gif, skip the static png in favor of the gif
         const baseName = ent.name.slice(0, -ext.length).toLowerCase();
         if (ext === '.png' && (gifNames.has(baseName + '.gif') || gifNames.has(baseName + '-sheet.gif'))) {
           continue;
         }
 
-        if (['.png', '.jpg', '.jpeg', '.gif', '.mov', '.mp4'].includes(ext)) {
-          const category = getCategoryForAsset(meta.id, relativeSub, ent.name);
-          const webPath = ('asset game saya kerjakan/' + gFolder + '/' + (relativeSub ? relativeSub + '/' : '') + ent.name).replace(/\\\\/g, '/');
+        if (['.png', '.jpg', '.jpeg', '.webp', '.gif', '.mov', '.mp4'].includes(ext)) {
+          const category = resolveCategory(relativeSub, ent.name);
+          const webPath = (webRoot + '/' + (relativeSub ? relativeSub + '/' : '') + ent.name).replace(/\\\\/g, '/');
           const stat = fs.statSync(fullPath);
-          catalog[meta.id].assets.push({
+          results.push({
             fileName: ent.name,
             category: category,
             path: webPath,
@@ -104,7 +99,31 @@ for (const [gFolder, meta] of Object.entries(gameMeta)) {
     }
   }
 
-  walk(gDir, '');
+  walk(rootDir, '');
+  return results;
+}
+
+const catalog = {};
+for (const [gFolder, meta] of Object.entries(gameMeta)) {
+  const gDir = path.join('asset game saya kerjakan', gFolder);
+  catalog[meta.id] = {
+    id: meta.id,
+    num: meta.num,
+    title: meta.title,
+    assets: collectMediaAssets(gDir, 'asset game saya kerjakan/' + gFolder, (rel, name) =>
+      getCategoryForAsset(meta.id, rel, name)
+    )
+  };
+}
+
+for (const [key, meta] of Object.entries(otherArtFolders)) {
+  catalog[key] = {
+    id: meta.id,
+    num: meta.num,
+    title: meta.title,
+    folder: meta.folder,
+    assets: collectMediaAssets(meta.folder, meta.folder, () => meta.title)
+  };
 }
 
 fs.writeFileSync('game-assets-catalog.json', JSON.stringify(catalog, null, 2), 'utf8');

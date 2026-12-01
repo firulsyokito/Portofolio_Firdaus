@@ -703,6 +703,111 @@
     }
   }
 
+  /* SHARED ASSET BOARD RENDERER */
+  function createAssetShowcaseBoard(items, options) {
+    const opts = options || {};
+    const board = document.createElement('div');
+    board.className = 'raw-showcase-board';
+    if (opts.pixelated) {
+      board.classList.add('pixelated');
+    }
+
+    const grid = document.createElement('div');
+    grid.className = 'raw-showcase-grid';
+    if (opts.isCharCategory && items.length > 1) {
+      grid.classList.add('raw-showcase-grid--character');
+    }
+    board.appendChild(grid);
+
+    let isExpanded = false;
+    const maxInitial = opts.maxInitial || 14;
+
+    function renderBoardItems() {
+      grid.innerHTML = '';
+      const displayItems = (items.length <= maxInitial || isExpanded)
+        ? items
+        : items.slice(0, maxInitial);
+
+      displayItems.forEach((asset, idx) => {
+        const itemEl = document.createElement('div');
+        itemEl.className = 'raw-asset-item';
+        if (opts.isCharCategory) {
+          itemEl.classList.add('raw-asset-item--character');
+        }
+        if (opts.isTallAsset) {
+          itemEl.classList.add('raw-asset-item--tall');
+        }
+        if (items.length === 1) {
+          itemEl.classList.add('raw-asset-item--solo');
+        }
+        if (asset.fileName.toLowerCase().includes('ui_asset')) {
+          itemEl.classList.add('raw-asset-item--banner');
+        }
+        if (asset.path && asset.path.includes('game 1') && asset.path.includes('background')) {
+          itemEl.classList.add('raw-asset-item--wide-half');
+        }
+        itemEl.setAttribute('role', 'button');
+        itemEl.setAttribute('tabindex', '0');
+        itemEl.setAttribute('aria-label', `Lihat aset ${asset.fileName}`);
+
+        if (asset.type === 'video') {
+          const video = document.createElement('video');
+          video.src = asset.path;
+          video.muted = true;
+          video.loop = true;
+          video.playsInline = true;
+          video.preload = 'metadata';
+          itemEl.appendChild(video);
+        } else {
+          const img = document.createElement('img');
+          img.src = asset.path;
+          img.alt = asset.fileName;
+          img.loading = 'lazy';
+          itemEl.appendChild(img);
+        }
+
+        function triggerPreview() {
+          if (typeof window.openDirectLightbox === 'function') {
+            window.openDirectLightbox(items, idx);
+          }
+        }
+
+        itemEl.addEventListener('click', triggerPreview);
+        itemEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerPreview();
+          }
+        });
+
+        grid.appendChild(itemEl);
+      });
+
+      const existingFooter = board.querySelector('.raw-showcase-footer');
+      if (existingFooter) existingFooter.remove();
+
+      if (items.length > maxInitial) {
+        const footer = document.createElement('div');
+        footer.className = 'raw-showcase-footer';
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'raw-btn-expand';
+        btn.textContent = isExpanded
+          ? 'Tampilkan Lebih Sedikit'
+          : `+ Lihat Semua (${items.length - maxInitial} Aset Lagi)`;
+        btn.addEventListener('click', () => {
+          isExpanded = !isExpanded;
+          renderBoardItems();
+        });
+        footer.appendChild(btn);
+        board.appendChild(footer);
+      }
+    }
+
+    renderBoardItems();
+    return board;
+  }
+
   /* INLINE GAME ASSETS SHOWCASE BOARD (Raw Artwork on Canvas, No Clutter) */
   function initInlineGameAssets() {
     const catalog = window.GAME_ASSETS_CATALOG;
@@ -776,113 +881,75 @@
         `;
         groupEl.appendChild(titleRow);
 
-        // Canvas / Board
-        const board = document.createElement('div');
-        board.className = 'raw-showcase-board';
-        if (pixelArtGames.has(pId)) {
-          board.classList.add('pixelated');
-        }
-
-        const grid = document.createElement('div');
-        grid.className = 'raw-showcase-grid';
-        if (isCharCategory && items.length > 1) {
-          grid.classList.add('raw-showcase-grid--character');
-        }
-        board.appendChild(grid);
-
-        let isExpanded = false;
-        const maxInitial = 14;
-
-        function renderBoardItems() {
-          grid.innerHTML = '';
-          const displayItems = (items.length <= maxInitial || isExpanded)
-            ? items
-            : items.slice(0, maxInitial);
-
-          displayItems.forEach((asset, idx) => {
-            const itemEl = document.createElement('div');
-            itemEl.className = 'raw-asset-item';
-            const isCharAsset = /character|boss|enem|role|player|harakter|animasi/i.test(catName);
-            if (isCharAsset) {
-              itemEl.classList.add('raw-asset-item--character');
-            }
-            const isTallAsset = /wall|obstacle/i.test(catName);
-            if (isTallAsset) {
-              itemEl.classList.add('raw-asset-item--tall');
-            }
-            if (items.length === 1) {
-              itemEl.classList.add('raw-asset-item--solo');
-            }
-            if (asset.fileName.toLowerCase().includes('ui_asset')) {
-              itemEl.classList.add('raw-asset-item--banner');
-            }
-            if (asset.path && asset.path.includes('game 1') && asset.path.includes('background')) {
-              itemEl.classList.add('raw-asset-item--wide-half');
-            }
-            itemEl.setAttribute('role', 'button');
-            itemEl.setAttribute('tabindex', '0');
-            itemEl.setAttribute('aria-label', `Lihat aset ${asset.fileName}`);
-
-            const isVideo = asset.type === 'video';
-            if (isVideo) {
-              const video = document.createElement('video');
-              video.src = asset.path;
-              video.muted = true;
-              video.loop = true;
-              video.playsInline = true;
-              video.preload = 'metadata';
-              itemEl.appendChild(video);
-            } else {
-              const img = document.createElement('img');
-              img.src = asset.path;
-              img.alt = asset.fileName;
-              img.loading = 'lazy';
-              itemEl.appendChild(img);
-            }
-
-            function triggerPreview() {
-              if (typeof window.openDirectLightbox === 'function') {
-                window.openDirectLightbox(items, idx);
-              }
-            }
-
-            itemEl.addEventListener('click', triggerPreview);
-            itemEl.addEventListener('keydown', (e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                triggerPreview();
-              }
-            });
-
-            grid.appendChild(itemEl);
-          });
-
-          const existingFooter = board.querySelector('.raw-showcase-footer');
-          if (existingFooter) existingFooter.remove();
-
-          if (items.length > maxInitial) {
-            const footer = document.createElement('div');
-            footer.className = 'raw-showcase-footer';
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'raw-btn-expand';
-            btn.textContent = isExpanded 
-              ? 'Tampilkan Lebih Sedikit' 
-              : `+ Lihat Semua (${items.length - maxInitial} Aset Lagi)`;
-            btn.addEventListener('click', () => {
-              isExpanded = !isExpanded;
-              renderBoardItems();
-            });
-            footer.appendChild(btn);
-            board.appendChild(footer);
-          }
-        }
-
-        renderBoardItems();
+        const board = createAssetShowcaseBoard(items, {
+          pixelated: pixelArtGames.has(pId),
+          isCharCategory: isCharCategory,
+          isTallAsset: /wall|obstacle/i.test(catName)
+        });
         groupEl.appendChild(board);
         container.appendChild(groupEl);
       });
     });
+  }
+
+  /* OTHER ARTWORKS TABS (Asset Pixel / Raster / 3D Lainnya) */
+  function initOtherArtSection() {
+    const panel = document.getElementById('other-art-panel');
+    const tabs = Array.from(document.querySelectorAll('.other-art-tab[data-other-art-key]'));
+    if (!panel || !tabs.length) return;
+
+    const catalog = window.GAME_ASSETS_CATALOG || {};
+    const defaults = {
+      other_pixel: { title: 'Asset Pixel Lainnya', folder: 'asset pixel lainnya', pixelated: true },
+      other_raster: { title: 'Asset Raster Lainnya', folder: 'asset raster lainnya', pixelated: false },
+      other_3d: { title: 'Asset 3D Lainnya', folder: 'asset 3d lainnya', pixelated: false }
+    };
+
+    Object.keys(defaults).forEach((key) => {
+      const badge = document.querySelector(`[data-count-for="${key}"]`);
+      if (badge) {
+        const count = (catalog[key] && Array.isArray(catalog[key].assets)) ? catalog[key].assets.length : 0;
+        badge.textContent = String(count);
+      }
+    });
+
+    function renderOtherArt(key) {
+      const meta = defaults[key] || defaults.other_pixel;
+      const entry = catalog[key] || {};
+      const assets = Array.isArray(entry.assets) ? entry.assets : [];
+
+      tabs.forEach((tab) => {
+        const isActive = tab.dataset.otherArtKey === key;
+        tab.classList.toggle('is-active', isActive);
+        tab.setAttribute('aria-selected', String(isActive));
+      });
+
+      panel.innerHTML = '';
+
+      if (!assets.length) {
+        const emptyBoard = document.createElement('div');
+        emptyBoard.className = 'raw-showcase-board other-art-empty';
+        emptyBoard.innerHTML = `
+          <p>Belum ada file gambar atau video di <strong>${meta.title}</strong>.</p>
+          <p>Tambahkan aset ke folder <code>${meta.folder}/</code> lalu jalankan <code>node scripts/build_catalog.js</code> untuk menampilkannya di sini.</p>
+        `;
+        panel.appendChild(emptyBoard);
+        return;
+      }
+
+      const board = createAssetShowcaseBoard(assets, {
+        pixelated: meta.pixelated
+      });
+      panel.appendChild(board);
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        renderOtherArt(tab.dataset.otherArtKey);
+      });
+    });
+
+    renderOtherArt(tabs[0].dataset.otherArtKey);
   }
 
   /* BOOTSTRAP */
@@ -896,6 +963,7 @@
     initHeroCharParallax();
     initLightbox();
     initInlineGameAssets();
+    initOtherArtSection();
 
     const urlParams = new URLSearchParams(window.location.search);
     const scrollToId = urlParams.get('scroll');
