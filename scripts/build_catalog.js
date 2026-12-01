@@ -55,9 +55,9 @@ const gameMeta = {
 };
 
 const otherArtFolders = {
-  other_pixel: { id: 'other_pixel', num: '08', title: 'Asset Pixel Lainnya', folder: 'asset pixel lainnya' },
-  other_raster: { id: 'other_raster', num: '09', title: 'Asset Raster Lainnya', folder: 'asset raster lainnya' },
-  other_3d: { id: 'other_3d', num: '10', title: 'Asset 3D Lainnya', folder: 'asset 3d lainnya' }
+  other_pixel: { id: 'other_pixel', num: '08', title: 'Asset Pixel Lainnya', folder: 'Asset pixel lainnya' },
+  other_raster: { id: 'other_raster', num: '09', title: 'Asset Raster Lainnya', folder: 'Asset Raster lainnya' },
+  other_3d: { id: 'other_3d', num: '10', title: 'Asset 3D Lainnya', folder: 'Asset 3D lainnya' }
 };
 
 function collectMediaAssets(rootDir, webRoot, resolveCategory) {

@@ -900,9 +900,9 @@
 
     const catalog = window.GAME_ASSETS_CATALOG || {};
     const defaults = {
-      other_pixel: { title: 'Asset Pixel Lainnya', folder: 'asset pixel lainnya', pixelated: true },
-      other_raster: { title: 'Asset Raster Lainnya', folder: 'asset raster lainnya', pixelated: false },
-      other_3d: { title: 'Asset 3D Lainnya', folder: 'asset 3d lainnya', pixelated: false }
+      other_pixel: { title: 'Asset Pixel Lainnya', folder: 'Asset pixel lainnya', pixelated: true },
+      other_raster: { title: 'Asset Raster Lainnya', folder: 'Asset Raster lainnya', pixelated: false },
+      other_3d: { title: 'Asset 3D Lainnya', folder: 'Asset 3D lainnya', pixelated: false }
     };
 
     Object.keys(defaults).forEach((key) => {

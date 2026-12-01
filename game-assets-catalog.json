@@ -1372,12 +1372,12 @@
                         "id":  "other_pixel",
                         "num":  "08",
                         "title":  "Asset Pixel Lainnya",
-                        "folder":  "asset pixel lainnya",
+                        "folder":  "Asset pixel lainnya",
                         "assets":  [
                                        {
                                            "fileName":  "1 kayu.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/1 kayu.png",
+                                           "path":  "Asset pixel lainnya/1 kayu.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  1180
@@ -1385,7 +1385,7 @@
                                        {
                                            "fileName":  "cangkul dan penyiram.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/cangkul dan penyiram.png",
+                                           "path":  "Asset pixel lainnya/cangkul dan penyiram.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  1743
@@ -1393,7 +1393,7 @@
                                        {
                                            "fileName":  "CHARAKTER ANIM-Sheet.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/CHARAKTER ANIM-Sheet.png",
+                                           "path":  "Asset pixel lainnya/CHARAKTER ANIM-Sheet.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  12784
@@ -1401,7 +1401,7 @@
                                        {
                                            "fileName":  "gandum.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/gandum.png",
+                                           "path":  "Asset pixel lainnya/gandum.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  3163
@@ -1409,7 +1409,7 @@
                                        {
                                            "fileName":  "hasil panen.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/hasil panen.png",
+                                           "path":  "Asset pixel lainnya/hasil panen.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  2727
@@ -1417,7 +1417,7 @@
                                        {
                                            "fileName":  "jalan.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/jalan.png",
+                                           "path":  "Asset pixel lainnya/jalan.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  6642
@@ -1425,7 +1425,7 @@
                                        {
                                            "fileName":  "kantong biji.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/kantong biji.png",
+                                           "path":  "Asset pixel lainnya/kantong biji.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  1865
@@ -1433,7 +1433,7 @@
                                        {
                                            "fileName":  "karpet kelok kelok.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/karpet kelok kelok.png",
+                                           "path":  "Asset pixel lainnya/karpet kelok kelok.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  3565
@@ -1441,7 +1441,7 @@
                                        {
                                            "fileName":  "ketang.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/ketang.png",
+                                           "path":  "Asset pixel lainnya/ketang.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  1192
@@ -1449,7 +1449,7 @@
                                        {
                                            "fileName":  "kursit.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/kursit.png",
+                                           "path":  "Asset pixel lainnya/kursit.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  2199
@@ -1457,7 +1457,7 @@
                                        {
                                            "fileName":  "makanan.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/makanan.png",
+                                           "path":  "Asset pixel lainnya/makanan.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  6490
@@ -1465,7 +1465,7 @@
                                        {
                                            "fileName":  "meja singledan panjang.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/meja singledan panjang.png",
+                                           "path":  "Asset pixel lainnya/meja singledan panjang.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  2470
@@ -1473,7 +1473,7 @@
                                        {
                                            "fileName":  "Objekkasur dll.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/Objekkasur dll.png",
+                                           "path":  "Asset pixel lainnya/Objekkasur dll.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  4391
@@ -1481,7 +1481,7 @@
                                        {
                                            "fileName":  "siram.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/siram.png",
+                                           "path":  "Asset pixel lainnya/siram.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  6002
@@ -1489,7 +1489,7 @@
                                        {
                                            "fileName":  "stair.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/stair.png",
+                                           "path":  "Asset pixel lainnya/stair.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  2319
@@ -1497,7 +1497,7 @@
                                        {
                                            "fileName":  "tanah tani.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/tanah tani.png",
+                                           "path":  "Asset pixel lainnya/tanah tani.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  5582
@@ -1505,7 +1505,7 @@
                                        {
                                            "fileName":  "wortel.png",
                                            "category":  "Asset Pixel Lainnya",
-                                           "path":  "asset pixel lainnya/wortel.png",
+                                           "path":  "Asset pixel lainnya/wortel.png",
                                            "ext":  ".png",
                                            "type":  "image",
                                            "size":  1163
@@ -1516,12 +1516,12 @@
                          "id":  "other_raster",
                          "num":  "09",
                          "title":  "Asset Raster Lainnya",
-                         "folder":  "asset raster lainnya",
+                         "folder":  "Asset Raster lainnya",
                          "assets":  [
                                         {
                                             "fileName":  "Screenshot 2026-12-01 130417.png",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/Screenshot 2026-12-01 130417.png",
+                                            "path":  "Asset Raster lainnya/Screenshot 2026-12-01 130417.png",
                                             "ext":  ".png",
                                             "type":  "image",
                                             "size":  451191
@@ -1529,7 +1529,7 @@
                                         {
                                             "fileName":  "Screenshot 2026-12-01 130431.png",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/Screenshot 2026-12-01 130431.png",
+                                            "path":  "Asset Raster lainnya/Screenshot 2026-12-01 130431.png",
                                             "ext":  ".png",
                                             "type":  "image",
                                             "size":  657402
@@ -1537,7 +1537,7 @@
                                         {
                                             "fileName":  "Screenshot 2026-12-01 131338.png",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/Screenshot 2026-12-01 131338.png",
+                                            "path":  "Asset Raster lainnya/Screenshot 2026-12-01 131338.png",
                                             "ext":  ".png",
                                             "type":  "image",
                                             "size":  208860
@@ -1545,7 +1545,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.41 (1).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41 (1).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41 (1).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  90309
@@ -1553,7 +1553,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.41 (2).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41 (2).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41 (2).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  74835
@@ -1561,7 +1561,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.41.jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41.jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.41.jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  62116
@@ -1569,7 +1569,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.42 (1).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42 (1).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42 (1).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  101566
@@ -1577,7 +1577,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.42 (2).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42 (2).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42 (2).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  136833
@@ -1585,7 +1585,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.42.jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42.jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.42.jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  63120
@@ -1593,7 +1593,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.43 (1).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43 (1).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43 (1).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  108357
@@ -1601,7 +1601,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.43 (2).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43 (2).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43 (2).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  150097
@@ -1609,7 +1609,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.43.jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43.jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.43.jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  200565
@@ -1617,7 +1617,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.44 (1).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (1).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (1).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  136616
@@ -1625,7 +1625,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.44 (2).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (2).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (2).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  134023
@@ -1633,7 +1633,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.44 (3).jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (3).jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44 (3).jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  225060
@@ -1641,7 +1641,7 @@
                                         {
                                             "fileName":  "WhatsApp Image 2026-12-01 at 13.26.44.jpeg",
                                             "category":  "Asset Raster Lainnya",
-                                            "path":  "asset raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44.jpeg",
+                                            "path":  "Asset Raster lainnya/WhatsApp Image 2026-12-01 at 13.26.44.jpeg",
                                             "ext":  ".jpeg",
                                             "type":  "image",
                                             "size":  133107
@@ -1652,12 +1652,12 @@
                      "id":  "other_3d",
                      "num":  "10",
                      "title":  "Asset 3D Lainnya",
-                     "folder":  "asset 3d lainnya",
+                     "folder":  "Asset 3D lainnya",
                      "assets":  [
                                     {
                                         "fileName":  "image.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/image.png",
+                                        "path":  "Asset 3D lainnya/image.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  261061
@@ -1665,7 +1665,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 131848.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 131848.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 131848.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  202894
@@ -1673,7 +1673,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 131953.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 131953.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 131953.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  101281
@@ -1681,7 +1681,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132031.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132031.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132031.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  109267
@@ -1689,7 +1689,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132041.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132041.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132041.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  176819
@@ -1697,7 +1697,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132046.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132046.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132046.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  242833
@@ -1705,7 +1705,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132050.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132050.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132050.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  95480
@@ -1713,7 +1713,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132054.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132054.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132054.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  119180
@@ -1721,7 +1721,7 @@
                                     {
                                         "fileName":  "Screenshot 2026-12-01 132118.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot 2026-12-01 132118.png",
+                                        "path":  "Asset 3D lainnya/Screenshot 2026-12-01 132118.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  313989
@@ -1729,7 +1729,7 @@
                                     {
                                         "fileName":  "Screenshot_2026-04-18_140723.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot_2026-04-18_140723.png",
+                                        "path":  "Asset 3D lainnya/Screenshot_2026-04-18_140723.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  161817
@@ -1737,7 +1737,7 @@
                                     {
                                         "fileName":  "Screenshot_2026-04-18_140750.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot_2026-04-18_140750.png",
+                                        "path":  "Asset 3D lainnya/Screenshot_2026-04-18_140750.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  273760
@@ -1745,7 +1745,7 @@
                                     {
                                         "fileName":  "Screenshot_2026-04-18_140802.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot_2026-04-18_140802.png",
+                                        "path":  "Asset 3D lainnya/Screenshot_2026-04-18_140802.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  150211
@@ -1753,7 +1753,7 @@
                                     {
                                         "fileName":  "Screenshot_2026-06-29_192330.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot_2026-06-29_192330.png",
+                                        "path":  "Asset 3D lainnya/Screenshot_2026-06-29_192330.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  326029
@@ -1761,7 +1761,7 @@
                                     {
                                         "fileName":  "Screenshot_2026-06-29_192347.png",
                                         "category":  "Asset 3D Lainnya",
-                                        "path":  "asset 3d lainnya/Screenshot_2026-06-29_192347.png",
+                                        "path":  "Asset 3D lainnya/Screenshot_2026-06-29_192347.png",
                                         "ext":  ".png",
                                         "type":  "image",
                                         "size":  201632
